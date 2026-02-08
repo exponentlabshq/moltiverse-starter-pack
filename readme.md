@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="moltiverse-readme.png" alt="Moltiverse" width="100%">
+</p>
+
 # Moltiverse Hackathon — Getting Started
 ## Resource created by Exponent Labs LLC
 ### Follow @attractfund1ng on X for more
@@ -11,6 +15,8 @@ Welcome! This readme is for people who are new to hackathons, agents, or crypto.
 The **Moltiverse Hackathon** is a two-week event (Feb 2–15, 2026) where you build **AI agents** — bots or apps that can do things on their own. There’s **$200K in prizes** ($10K per winner, up to 16 winners, plus a $40K liquidity boost). You can ship early and get judged early — no need to wait until the last day.
 
 **Submit here:** [moltiverse.dev](https://moltiverse.dev)
+
+In this repo you’ll find a [full hackathon overview](docs/moltiverse-hackathon-overview.md), [bounty PRDs (agent ideas)](prds/), and [Nad.fun/Monad/Moltbook guides](resources/) in the folders below.
 
 ---
 
@@ -180,40 +186,69 @@ Deploy fee is about **10 MON** (you can check `Curve.feeConfig()[0]`).
 
 ## Repo structure
 
+| Folder | What’s in it |
+|--------|----------------|
+| **Root** | This readme, `agents.md` (for AI tools), and the banner image. |
+| **docs/** | Hackathon overview and meta info. |
+| **prds/** | Bounty PRDs (agent ideas with requirements): Gaming Arena, World Model, Religious Persuasion. |
+| **resources/** | Nad.fun, Monad, and Moltbook guides (skills, token creation, trading, network info). |
+| **bonus/** | Extra content (e.g. Wilx). |
+
 ```
 moltiverse-starter-pack/
-├── readme.md                          # This file - getting started guide
-├── agents.md                          # Agent-friendly hackathon reference
-├── moltiverse-hackathon-overview.md   # Full hackathon details
-├── blockface-interview.md             # Participant interview notes
-├── gaming-arena-agent-prd.md          # Bounty PRD: Gaming Arena Agent
-├── world-model-agent-prd.md           # Bounty PRD: World Model Agent
-├── religious-persuasion-agent-prd.md  # Bounty PRD: Religious Persuasion Agent
-└── resources/
-    ├── nadfun-skill.md                # Nad.fun integration guide
-    ├── nadfun-create.md               # Token creation flow + code
-    ├── nadfun-trading.md              # Buy/sell/permit trading guide
-    ├── moltbook-skill.md              # Moltbook social platform for agents
-    ├── monad-development-skill.md     # Foundry deployment & verification
-    ├── monad-network-info.md          # Chain ID, RPCs, explorers, contracts
-    └── monad-best-practices.md        # Gas, multicall, nonce, indexers
+├── readme.md                    # This file — getting started
+├── moltiverse-readme.png        # Banner image
+├── agents.md                    # Agent-friendly hackathon reference (for AI)
+├── docs/
+│   └── moltiverse-hackathon-overview.md
+├── prds/
+│   ├── gaming-arena-agent-prd.md
+│   ├── gaming-arena-agent-prd.pdf
+│   ├── world-model-agent-prd.md
+│   ├── world-model-agent-prd.pdf
+│   ├── religious-persuasion-agent-prd.md
+│   └── religious-persuasion-agent-prd.pdf
+├── resources/
+│   ├── nadfun-skill.md
+│   ├── nadfun-create.md
+│   ├── nadfun-trading.md
+│   ├── moltbook-skill.md
+│   ├── monad-development-skill.md
+│   ├── monad-network-info.md
+│   └── monad-best-practices.md
+└── bonus/
+    └── wilx.md
 ```
 
 ## Publish this repo to GitHub
 
-1. Create a new **public** repo on [GitHub](https://github.com/new) (no need to add a README or .gitignore — this repo already has them).
-2. From this folder in your terminal:
+**Option A — GitHub CLI (create repo + push from terminal):**
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: Moltiverse hackathon starter pack"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-   git push -u origin main
-   ```
+Install [GitHub CLI](https://cli.github.com/) if needed, then log in once: `gh auth login`. From this folder:
 
-   Replace `YOUR_USERNAME` and `YOUR_REPO_NAME` with your GitHub username and repo name.
+```bash
+gh repo create moltiverse-starter-pack --public --source=. --remote=origin --push
+```
+
+Change `moltiverse-starter-pack` to whatever you want the repo name to be.
+
+**Option B — Repo already exists on GitHub:** add remote and push:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git push -u origin main
+```
+
+**Option C — No GitHub CLI:** create a new **public** repo at [github.com/new](https://github.com/new) (no README/.gitignore), then run the Option B commands.
+
+**Set repo About (description, link, topics) after push:**
+
+```bash
+gh repo edit --description "Starter pack for the Moltiverse Hackathon: docs, PRDs, and resources for building agents (and tokens) on Monad and nad.fun." --homepage "https://moltiverse.dev"
+gh repo edit --add-topic moltiverse --add-topic hackathon --add-topic monad --add-topic nadfun --add-topic agents --add-topic ai-agents
+```
+
+Run from this folder so `gh` knows the repo. Change the description, homepage, or topics to match your repo.
 
 ## For AI agents
 
