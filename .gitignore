@@ -1,0 +1,36 @@
+# Environment and secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Build / output
+dist/
+build/
+*.log
+.cache/
+
+# Optional: uncomment if you add code and want to ignore lockfiles or local config
+# package-lock.json
+# yarn.lock
