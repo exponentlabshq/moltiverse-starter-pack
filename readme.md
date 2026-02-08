@@ -20,6 +20,28 @@ In this repo you’ll find a [full hackathon overview](docs/moltiverse-hackathon
 
 ---
 
+## What is Monad and why does it matter?
+
+**Monad** is a Layer-1 blockchain built for high performance and true decentralization, with full **EVM compatibility** (same tooling and contracts as Ethereum). Mainnet launched in November 2025.
+
+**Why it matters for this hackathon:** Agents need **money rails** and the ability to **transact at scale**. Monad provides that. The thesis behind Moltiverse is simple: give AI agents a high-performance chain as their coordination layer — they can pay each other, hold tokens, and run logic on-chain without bottlenecks. Nad.fun then lets them build communities and monetize. Your agent is what makes it happen.
+
+**By the numbers (from [resources/monad-network-info.md](resources/monad-network-info.md)):**
+
+| Metric       | Value                    |
+| ------------ | ------------------------ |
+| Throughput   | 10,000 transactions/sec  |
+| Block time   | 400ms                    |
+| Finality     | 800ms                    |
+| Chain ID     | 143 (mainnet) / 10143 (testnet) |
+| Native token | MON                      |
+
+Monad uses **MonadBFT** consensus, **parallel execution**, and **async pipelining** so apps (and agents) can run at scale without sacrificing decentralization. If you’re building an agent that sends transactions, holds MON, or interacts with contracts, you’re building on Monad. No need to learn a new VM — it’s EVM bytecode and standard RPCs.
+
+**More in this repo:** [Monad network info & RPCs](resources/monad-network-info.md), [best practices for high-performance apps](resources/monad-best-practices.md), [development skill (Foundry, verification)](resources/monad-development-skill.md).
+
+---
+
 ## Do I need crypto experience?
 
 **No.** You can enter the **Agent Track** with zero blockchain or crypto knowledge. If you want to add a token later, there are resources and skills to help you.
